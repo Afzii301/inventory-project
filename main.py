@@ -1,14 +1,5 @@
 
-# class inventory:
-#     def __init__(self, pro_name, price, quantity):
-#         self.pro_name = pro_name
-#         self.price = price
-#         self.quantity = quantity
-        
-#     def save_data(self):
-#         with open("data.txt", "a") as file:
-#             file.write(f"{self.pro_name},{self.price},{self.quantity}\n")
-        
+
 
 # products = []
 
